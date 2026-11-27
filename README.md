@@ -25,9 +25,9 @@ I'm building a local-first coach that uses engine evidence to explain why a move
 - **U of T DORL Lab · ~13% → 71% geometric coverage.** Shaped rewards for RL agents designing EV battery cooling channels. The new baseline averaged 71% across three packs.
 - **FireCompass · 50% → 83% retrieval accuracy.** Added hybrid search and metadata filtering, then measured the change across 200 benchmark prompts.
 
-## Selected work
+## ![Selected work](section-work.svg)
 
-### [Sentient Signals](https://github.com/Shreyaj-pseudo/Sentient-Signal)
+### `./` [Sentient Signals](https://github.com/Shreyaj-pseudo/Sentient-Signal)
 
 A local multimodal speech-understanding prototype with emotion classification and interruptible browser responses.
 
@@ -42,7 +42,7 @@ Whisper transcribes speech. MiniLM and wav2vec2 encode text and audio for emotio
 
 [Source](https://github.com/Shreyaj-pseudo/Sentient-Signal) · [Demo](https://www.loom.com/share/55a55c2358de4ff4a66e1a4402f7fc2e)
 
-### [Bibintell](https://github.com/BoyaZhangNB/Bibintell)
+### `./` [Bibintell](https://github.com/BoyaZhangNB/Bibintell)
 
 A Chrome extension that checks whether browsing supports your study topic and delivers escalating reminders. I built per-tab state and session analytics that store aggregate metrics and hostnames.
 
@@ -50,22 +50,23 @@ A Chrome extension that checks whether browsing supports your study topic and de
 
 [Source](https://github.com/BoyaZhangNB/Bibintell) · [Demo](https://www.loom.com/share/bd6233e7b9b74e2a8c0a76aef59c7927)
 
-### [MiniGPT-Shakespeare](https://github.com/Shreyaj-pseudo/Mini-Shakespeare-Transformer-model-)
+### `./` [MiniGPT-Shakespeare](https://github.com/Shreyaj-pseudo/Mini-Shakespeare-Transformer-model-)
 
 A character-level, decoder-only transformer built from scratch in PyTorch.
 
 ```text
-blocks         4      attention heads    4
-embedding    256      context length   128
-training     up to 90,000 iterations
-val loss     ~2.2 -> 1.7
+blocks / heads   4 / 4
+embedding        256
+context length   128
+training         up to 90k steps
+val loss         ~2.2 → 1.7
 ```
 
 `Python` · `PyTorch` · `Hugging Face`
 
 [Source](https://github.com/Shreyaj-pseudo/Mini-Shakespeare-Transformer-model-) · [Model weights](https://huggingface.co/Shreyaj-pseudo/shreyaj-mini-gpt-shakespeare)
 
-### [TruckGuard](https://github.com/Shreyaj-pseudo/TruckGuard)
+### `./` [TruckGuard](https://github.com/Shreyaj-pseudo/TruckGuard)
 
 A voice-first prototype for driver check-ins and fleet visibility, with scheduled voice interactions, rule-based fatigue scoring and LLM explanations. Built as an exploratory prototype.
 
@@ -74,7 +75,7 @@ A voice-first prototype for driver check-ins and fleet visibility, with schedule
 [Source](https://github.com/Shreyaj-pseudo/TruckGuard) · [Demo](https://www.loom.com/share/d7632394b33d4fb5a374106e715a8459)
 
 <details>
-<summary>More experiments</summary>
+<summary><code>ls ./experiments</code> · More experiments</summary>
 
 - [Intelligent Email Classifier](https://github.com/Shreyaj-pseudo/Personal-Mail-Classifier-using-different-models) · compared Naive Bayes and an LSTM across nine categories. Naive Bayes reached 87.3% test accuracy.
 - [Parallel Self-Decision Maker](https://github.com/Shreyaj-pseudo/Parallel-Self-decision-maker) · four reasoning personas in an AI decision-making application.
@@ -84,18 +85,29 @@ A voice-first prototype for driver check-ins and fleet visibility, with schedule
 
 </details>
 
-[All repositories →](https://github.com/Shreyaj-pseudo?tab=repositories)
+[Browse all repositories →](https://github.com/Shreyaj-pseudo?tab=repositories)
 
-## Experience
+## ![Experience](section-experience.svg)
 
-- **UHN / KHERG · Python Developer I** (Oct 2026–present). Investigating recurring failures and logging issues in scheduled jobs within a multi-study clinical research system.
-- **TTC Innovation · AI & Data Analyst Intern** (Jun–Sep 2026). Evaluated an embedded audio detector and presented results that advanced the product to yard testing.
-- **U of T DORL Lab · Undergraduate Research Assistant** (May–Sep 2026). Worked on reinforcement learning and geometry processing. Our team placed third in the Data/Computer Science/AI podium category at UnERD 2026.
-- **FireCompass · Applied AI/ML Engineering Intern** (May–Jul 2025). Built a LangGraph RAG agent, automated its evaluation, and implemented a separate FastAPI service.
+- **UHN / KHERG · Python Developer I** · `Oct 2026–present`  
+  Investigating recurring failures and logging issues in scheduled jobs within a multi-study clinical research system.
 
-## Toolkit
+- **TTC Innovation · AI & Data Analyst Intern** · `Jun–Sep 2026`  
+  Evaluated an embedded audio detector and presented results that advanced the product to yard testing.
 
-- **Languages:** Python, JavaScript, SQL, C, R
-- **ML and AI:** PyTorch, scikit-learn, LangGraph, Gymnasium, OpenCV
-- **Backend:** FastAPI, Node.js, PostgreSQL, MongoDB
-- **Engineering:** Docker, Linux, Git, pytest, Ruff
+- **U of T DORL Lab · Undergraduate Research Assistant** · `May–Sep 2026`  
+  Worked on reinforcement learning and geometry processing. Our team placed third in the Data/Computer Science/AI podium category at UnERD 2026.
+
+- **FireCompass · Applied AI/ML Engineering Intern** · `May–Jul 2025`  
+  Built a LangGraph RAG agent, automated its evaluation, and implemented a separate FastAPI service.
+
+## ![Toolkit](section-toolkit.svg)
+
+- `languages` · Python, JavaScript, SQL, C, R
+- `ml & ai` · PyTorch, scikit-learn, LangGraph, Gymnasium, OpenCV
+- `backend` · FastAPI, Node.js, PostgreSQL, MongoDB
+- `engineering` · Docker, Linux, Git, pytest, Ruff
+
+---
+
+`> contact` · [Email](mailto:shreyaj.palchoudhury@mail.utoronto.ca) · [LinkedIn](https://www.linkedin.com/in/shreyaj-pal-choudhury-826465271/)
