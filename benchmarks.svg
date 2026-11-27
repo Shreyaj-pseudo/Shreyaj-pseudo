@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 135" width="760" height="135" role="img" aria-labelledby="title desc">
+  <title id="title">Measured engineering results</title>
+  <desc id="desc">Three before-and-after comparisons on a common 0–100 percent scale for audio detection, geometric coverage, and retrieval accuracy.</desc>
+  <rect x=".5" y=".5" width="759" height="134" rx="12" fill="#101916" stroke="#3e5c4f"/>
+  <path d="M253 18v99m254-99v99" fill="none" stroke="#3e5c4f"/>
+  <g font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" fill="#bdcfc4">
+    <g transform="translate(24 0)">
+      <text y="31" font-size="16">TTC / AUDIO F1</text>
+      <text y="69" font-size="30" font-weight="bold" fill="#f0f8ed">30% → 95%</text>
+      <path d="M0 92h200m-200 16h200" stroke="#2e483d" stroke-width="5"/>
+      <path d="M0 92h60" stroke="#7e9c8e" stroke-width="5"/>
+      <path d="M0 108h190" stroke="#a7f1c2" stroke-width="5"/>
+    </g>
+    <g transform="translate(277 0)">
+      <text y="31" font-size="16">DORL / COVERAGE</text>
+      <text y="69" font-size="30" font-weight="bold" fill="#f0f8ed">~13% → 71%</text>
+      <path d="M0 92h200m-200 16h200" stroke="#2e483d" stroke-width="5"/>
+      <path d="M0 92h26" stroke="#7e9c8e" stroke-width="5"/>
+      <path d="M0 108h142" stroke="#a7f1c2" stroke-width="5"/>
+    </g>
+    <g transform="translate(531 0)">
+      <text y="31" font-size="16">FIRECOMPASS / RAG</text>
+      <text y="69" font-size="30" font-weight="bold" fill="#f0f8ed">50% → 83%</text>
+      <path d="M0 92h200m-200 16h200" stroke="#2e483d" stroke-width="5"/>
+      <path d="M0 92h100" stroke="#7e9c8e" stroke-width="5"/>
+      <path d="M0 108h166" stroke="#a7f1c2" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

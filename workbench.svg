@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 218" width="760" height="218" role="img" aria-labelledby="title desc">
+  <title id="title">Shreyaj's workbench</title>
+  <desc id="desc">A terminal introducing software engineering and applied AI, with a hand-drawn vector CRT.</desc>
+  <style>
+    .mono { font-family: ui-monospace, 'DejaVu Sans Mono', Consolas, monospace; }
+    @keyframes cursor { 0%, 100% { opacity: 1; } 50% { opacity: .22; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: cursor 1.1s steps(1, end) 2; }
+    }
+  </style>
+  <defs>
+    <pattern id="vents" width="7" height="10" patternUnits="userSpaceOnUse">
+      <path d="M2 2v6" stroke="#638577" stroke-width="2"/>
+    </pattern>
+    <pattern id="screen-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#25443a" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="759" height="217" rx="12" fill="#101916" stroke="#3e5c4f"/>
+  <path d="M1 41h758M1 180h758" fill="none" stroke="#3e5c4f"/>
+  <g class="mono" font-size="16" fill="#b9d0c3">
+    <text x="24" y="26">~/shreyaj/workbench</text>
+    <text x="735" y="26" text-anchor="end">TORONTO, ON</text>
+    <text x="24" y="203" fill="#a7f1c2">$</text>
+    <text x="46" y="203">whoami</text>
+  </g>
+  <rect class="cursor" x="110" y="190" width="9" height="16" fill="#a7f1c2"/>
+  <g fill="#f0f8ed" font-family="system-ui, 'Segoe UI', sans-serif" font-weight="700" font-size="45" letter-spacing="-1.2">
+    <text x="24" y="102">Software engineering</text>
+    <text x="24" y="153" fill="#a7f1c2">&amp; applied AI</text>
+  </g>
+  <g transform="translate(580 55)">
+    <path d="M21 3h101l14 12v76l-11 8H8V15z" fill="#253d33" stroke="#749183" stroke-width="1.5"/>
+    <path d="M8 15h15m99-12v87l14 1m-14-1H8" fill="none" stroke="#638577"/>
+    <rect x="19" y="15" width="91" height="61" rx="8" fill="#101916" stroke="#749183"/>
+    <rect x="24" y="20" width="81" height="51" rx="5" fill="url(#screen-grid)"/>
+    <path d="M32 48h13l9-12 10 22 10-15 8 5h16" fill="none" stroke="#a7f1c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="24" cy="83" r="2" fill="#a7f1c2"/>
+    <rect x="78" y="78" width="29" height="10" fill="url(#vents)"/>
+    <path d="M39 99h54l10 12H29z" fill="#253d33" stroke="#749183" stroke-width="1.5"/>
+  </g>
+</svg>
